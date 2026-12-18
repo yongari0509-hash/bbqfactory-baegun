@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://yongari0509-hash.github.io/bbqfactory-baegun/sitemap.xml
